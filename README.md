@@ -62,7 +62,7 @@ Este projeto tem como objetivo demonstrar:
 ## ▶️ Trailer e Projeto
 
 🔗 **Link do projeto:**  
-https://lnkd.in/ehsHzvAP
+https://quack-and-corn.pietroponciano.com/
 
 ---
 
